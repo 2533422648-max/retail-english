@@ -1,7 +1,7 @@
 /* Generated at build time. Caches this app for offline practice. */
-const CACHE = "yiju-1794902448399"
+const CACHE = "yiju-1796272180802"
 const SCOPE = "/retail-english/yiju/"
-const ASSETS = ["/retail-english/yiju/","/retail-english/yiju/assets/index-BMif-YiM.js","/retail-english/yiju/assets/index-C2994p2B.css","/retail-english/yiju/favicon.svg","/retail-english/yiju/icons/apple-touch-icon.png","/retail-english/yiju/icons/icon-192.png","/retail-english/yiju/icons/icon-512.png","/retail-english/yiju/icons/icon-maskable-512.png","/retail-english/yiju/index.html","/retail-english/yiju/manifest.webmanifest"]
+const ASSETS = ["/retail-english/yiju/","/retail-english/yiju/assets/index-CIeM6Ibr.js","/retail-english/yiju/assets/index-Q5I0t3TJ.css","/retail-english/yiju/favicon.svg","/retail-english/yiju/icons/apple-touch-icon.png","/retail-english/yiju/icons/icon-192.png","/retail-english/yiju/icons/icon-512.png","/retail-english/yiju/icons/icon-maskable-512.png","/retail-english/yiju/index.html","/retail-english/yiju/manifest.webmanifest"]
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
